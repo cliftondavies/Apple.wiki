@@ -14,7 +14,7 @@ CSS Grid is solely employed for the layout and alignment of this webpage.
 
 For Page Wrapper, a grid with three rows is created to position the three main areas - Top, Middle, and Bottom/Footer.
 
-A background image is applied to the Top. This part is laid out as a two-row grid to position and align the navbar and header within it. The navbar is mainly styled using an eight-column grid and a linear-gradient background. The list items and their links are displayed as a grid in order to center the text content within them. A background image is also applied to the input field within the navbar, and a border is set on it so that its height can be adjusted. The search icon is positioned as absolute within the input field.
+A background image is applied to the Top. This part is laid out as a two-row grid to position and align the navbar and header within it. The navbar is mainly styled using an eight-column grid and a linear-gradient background. The list items and their links are displayed as a grid in order to center the text contained within them. A background image is also applied to the input field within the navbar, and a border is set on it so that its height can be adjusted. The search icon is positioned as absolute within the input field.
 
 The list of images in the Middle is laid out using a grid that automatically fits as many images based on the grid column sizes specified.
 
